@@ -6,57 +6,50 @@ const config: Config = {
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
-  darkMode: "class",
   theme: {
     extend: {
-      colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
-        wellness: {
-          50: "#f0fdf4",
-          100: "#dcfce7",
-          200: "#bbf7d0",
-          300: "#86efac",
-          400: "#4ade80",
-          500: "#22c55e",
-          600: "#16a34a",
-          700: "#15803d",
-          800: "#166534",
-          900: "#14532d",
-        },
-        vital: {
-          50: "#f0fdfa",
-          100: "#ccfbf1",
-          200: "#99f6e4",
-          300: "#5eead4",
-          400: "#2dd4bf",
-          500: "#14b8a6",
-          600: "#0d9488",
-          700: "#0f766e",
-          800: "#115e59",
-          900: "#134e4a",
-        },
-        warm: {
-          50: "#fafaf9",
-          100: "#f5f5f4",
-          200: "#e7e5e4",
-          300: "#d6d3d1",
-          400: "#a8a29e",
-          500: "#78716c",
-        },
+      fontFamily: {
+        sans: ["var(--font-sans)", "system-ui", "-apple-system", "sans-serif"],
+        display: [
+          "var(--font-display)",
+          "var(--font-sans)",
+          "system-ui",
+          "sans-serif",
+        ],
       },
-      borderRadius: {
-        "2xl": "1rem",
-        "3xl": "1.5rem",
-        "4xl": "2rem",
+      colors: {
+        navy: {
+          DEFAULT: "#0B1914",
+          800: "#132A22",
+          700: "#243B33",
+          600: "#475E55",
+        },
+        forest: {
+          DEFAULT: "#063729",
+          light: "#0A4D3A",
+        },
+        surface: {
+          DEFAULT: "#FEFCE8",
+          card: "#FFFDF5",
+          subtle: "#FAF5D8",
+          muted: "#F4ECC8",
+          pink: "#FDF2F8",
+        },
+        accent: {
+          DEFAULT: "#059669",
+          hover: "#047857",
+          soft: "#ECFDF5",
+        },
       },
       boxShadow: {
-        soft: "0 2px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025)",
-        card: "0 4px 20px -2px rgba(16, 185, 129, 0.06), 0 2px 8px -1px rgba(0, 0, 0, 0.04)",
-        glow: "0 0 25px -5px rgba(16, 185, 129, 0.25)",
+        card: "0 1px 2px rgba(6, 55, 41, 0.04), 0 8px 24px -8px rgba(6, 55, 41, 0.07)",
+        "card-hover":
+          "0 8px 20px rgba(6, 55, 41, 0.08), 0 20px 40px -14px rgba(5, 150, 105, 0.18)",
+        pill: "0 4px 20px -2px rgba(6, 55, 41, 0.09)",
       },
     },
   },
   plugins: [],
 };
+
 export default config;

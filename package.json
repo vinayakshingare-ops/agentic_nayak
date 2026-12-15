@@ -1,5 +1,5 @@
 {
-  "name": "agentic_nayak",
+  "name": "nayak-catalog",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,17 +9,16 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@prisma/client": "5.22.0",
-    "@types/canvas-confetti": "^1.9.0",
-    "canvas-confetti": "^1.9.4",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
     "clsx": "^2.1.1",
     "lucide-react": "^1.41.0",
     "next": "14.2.15",
-    "prisma": "5.22.0",
     "react": "^18",
     "react-dom": "^18",
-    "recharts": "^3.10.1",
-    "tailwind-merge": "^3.6.0"
+    "resend": "^6.44.0",
+    "tailwind-merge": "^3.6.0",
+    "zod": "^3.23.8"
   },
   "devDependencies": {
     "@types/node": "^20",
